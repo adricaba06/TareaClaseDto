@@ -24,7 +24,7 @@ public class Producto {
     private List<String> imagenes;
     @ManyToOne
     @JoinColumn(name = "categoria_id")
-    private Categoria Categoria;
+    private Categoria categoria;
 
 
 }
